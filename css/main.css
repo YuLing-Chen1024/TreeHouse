@@ -1,0 +1,1281 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100;300;400;500;700;900&family=Roboto&family=Noto+Serif+TC:wght@400;500;600&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Serif+TC:wght@200..900&display=swap");
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, aside, canvas, details, embed, figure, figcaption, footer, header, hgroup, menu, nav, output, ruby, section, summary, time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+ol, ul {
+  list-style: none;
+}
+
+article, aside, details, figcaption, figure, footer, header, hgroup, main, nav, section, summary {
+  display: block;
+}
+
+audio, canvas, video {
+  display: inline-block;
+}
+
+audio:not([controls]) {
+  display: none;
+  height: 0;
+}
+
+[hidden] {
+  display: none;
+}
+
+a, input {
+  -webkit-tap-highlight-color: transparent;
+}
+a:focus, input:focus {
+  outline: 0;
+}
+a:active, a:hover, input:active, input:hover {
+  outline: 0;
+}
+
+abbr[title] {
+  border-bottom: 1px dotted;
+}
+
+b, strong {
+  font-weight: bold;
+}
+
+dfn {
+  font-style: italic;
+}
+
+hr {
+  -webkit-box-sizing: content-box;
+          box-sizing: content-box;
+  height: 0;
+}
+
+mark {
+  background: #ff0;
+  color: #000;
+}
+
+code, kbd, pre, samp {
+  font-family: monospace, serif;
+  font-size: 1em;
+}
+
+pre {
+  white-space: pre-wrap;
+}
+
+q {
+  quotes: "“" "”" "‘" "’";
+}
+
+small {
+  font-size: 80%;
+}
+
+sub {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+  top: -0.5em;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+svg:not(:root) {
+  overflow: hidden;
+}
+
+figure {
+  margin: 0;
+}
+
+fieldset {
+  border: 1px solid #c0c0c0;
+  margin: 0 2px;
+  padding: 0.35em 0.625em 0.75em;
+}
+
+legend {
+  border: 0;
+  padding: 0;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: 100%;
+  margin: 0;
+}
+
+button, input {
+  line-height: normal;
+  background-color: transparent;
+  border: none;
+}
+
+button, select {
+  text-transform: none;
+}
+
+select, input {
+  -webkit-appearance: none;
+  outline: none;
+  border: none;
+  background-color: transparent;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-transition: background-color 5000s ease-in-out 0s;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+button, html input[type=button] {
+  -webkit-appearance: button;
+  cursor: pointer;
+}
+
+input[type=reset], input[type=submit] {
+  -webkit-appearance: button;
+  cursor: pointer;
+}
+
+button[disabled], html input[disabled] {
+  cursor: default;
+}
+
+input[type=checkbox], input[type=radio] {
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  padding: 0;
+}
+input[type=search] {
+  -webkit-appearance: textfield;
+  -webkit-box-sizing: content-box;
+  box-sizing: content-box;
+}
+input[type=search]::-webkit-search-cancel-button, input[type=search]::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+button::-moz-focus-inner, input::-moz-focus-inner {
+  border: 0;
+  padding: 0;
+}
+
+textarea {
+  overflow: auto;
+  vertical-align: top;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+.clearfix {
+  zoom: 1;
+}
+.clearfix:before {
+  content: "";
+  display: table;
+}
+.clearfix:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+html {
+  font-family: sans-serif;
+  line-height: 1;
+  font-size: 16px;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+  display: block;
+  cursor: pointer;
+}
+
+@-webkit-keyframes aniLoading {
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes aniLoading {
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+html, body {
+  font-size: 100px;
+  font-family: "Noto Sans TC", Arial, Helvetica, "微軟正黑體", Microsoft JhengHei, Apple LiGothic, "蘋果儷中黑";
+  overflow-x: hidden;
+}
+
+#wrapper #main {
+  position: relative;
+  margin: auto;
+  font-size: 0.2rem;
+}
+
+.loading {
+  width: 100%;
+  height: calc(var(--vh, 1vh) * 100);
+  background-color: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 99999;
+}
+.loading .container {
+  height: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.loading .container .dot {
+  width: 0.2em;
+  height: 0.2em;
+  border-radius: 99999px;
+  background-color: #fff33e;
+  -webkit-animation-name: aniLoading;
+          animation-name: aniLoading;
+  -webkit-animation-iteration-count: infinite;
+          animation-iteration-count: infinite;
+  -webkit-animation-duration: 1.5s;
+          animation-duration: 1.5s;
+  margin: 0 0.05em;
+}
+.loading .container .dot:first-of-type {
+  -webkit-animation-delay: 0.1s;
+          animation-delay: 0.1s;
+}
+.loading .container .dot:nth-of-type(2) {
+  -webkit-animation-delay: 0.25s;
+          animation-delay: 0.25s;
+}
+.loading .container .dot:last-of-type {
+  -webkit-animation-delay: 0.4s;
+          animation-delay: 0.4s;
+}
+
+body {
+  font-size: 1.25vw;
+}
+body header {
+  background: #fff;
+  width: 100vw;
+  padding: 2.89vw 4.6vw;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  z-index: 999;
+}
+body header::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 10px;
+  background: -webkit-gradient(linear, left top, left bottom, from(rgba(0, 0, 0, 0.2)), to(transparent));
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), transparent);
+}
+body header .logo_H {
+  width: 13.9vw;
+  margin-right: 40.625vw;
+}
+body header .menu {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-right: 3.9vw;
+}
+body header .menu ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 1.875vw;
+}
+body header .menu ul li {
+  padding: 0.625vw;
+  border-radius: 0.625vw;
+}
+body header .menu ul .focusmenu {
+  background: #F5F5F5;
+}
+body header .AccountName {
+  background: -webkit-gradient(linear, left bottom, left top, from(#FFFFFF), color-stop(75%, #D6E4D1), to(#CAD8CA));
+  background: linear-gradient(to top, #FFFFFF 0%, #D6E4D1 75%, #CAD8CA 100%);
+  padding: 0.625vw 0.898vw;
+  border-radius: 0.625vw;
+  -webkit-box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+          box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+}
+body footer {
+  padding: 2.46vw 0;
+  background: #EEEEEE;
+  color: #757575;
+  position: relative;
+  text-align: center;
+  line-height: 3.593vw;
+  font-size: 1.171vw;
+}
+body footer::after {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 0;
+  width: 100%;
+  height: 10px;
+  background: -webkit-gradient(linear, left bottom, left top, from(rgba(0, 0, 0, 0.2)), to(transparent));
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.2), transparent);
+}
+body footer .logo_F {
+  width: 13.222vw;
+  margin: 0 auto;
+  margin-bottom: 0.39vw;
+}
+body hr {
+  margin: 0;
+  border: none;
+  height: 2px;
+  background-color: #000;
+  opacity: 0.24;
+}
+
+#LoginPage #main {
+  background: #F3CA52;
+  min-height: 100vh;
+  padding: 5.468vw 13.671vw;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+#LoginPage #main .container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  height: calc(100vh - 10.936vw);
+}
+#LoginPage #main .container .left {
+  width: 60%;
+  position: relative;
+}
+#LoginPage #main .container .left .logo_H {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+          transform: translate(-50%, -50%);
+  width: 28.135vw;
+}
+#LoginPage #main .container .right {
+  width: 40%;
+  background: #fff;
+  border-radius: 4.687vw;
+  text-align: center;
+  padding: 0 3.9vw;
+  padding-top: 13.281vw;
+  color: #0A6847;
+  font-weight: bold;
+}
+#LoginPage #main .container .right .right_title {
+  font-size: 2.5vw;
+}
+#LoginPage #main .container .right .account, #LoginPage #main .container .right .password {
+  border: 0.15vw solid #0A6847;
+  border-radius: 999px;
+  width: 100%;
+  padding: 0.39vw;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+#LoginPage #main .container .right .account label, #LoginPage #main .container .right .account input, #LoginPage #main .container .right .password label, #LoginPage #main .container .right .password input {
+  font-size: 1.015vw;
+}
+#LoginPage #main .container .right .account label, #LoginPage #main .container .right .password label {
+  background: #F3CA52;
+  border: 0.15vw solid #0A6847;
+  padding: 0.5vw 0.78vw;
+  border-radius: 999px;
+  white-space: nowrap;
+  -ms-flex-negative: 0;
+      flex-shrink: 0;
+  margin-right: 1vw;
+}
+#LoginPage #main .container .right .account input, #LoginPage #main .container .right .password input {
+  -webkit-box-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+  width: 100%;
+}
+#LoginPage #main .container .right .account {
+  margin: 3.125vw 0 0.937vw 0;
+}
+#LoginPage #main .container .right .password {
+  margin-bottom: 3.125vw;
+}
+#LoginPage #main .container .right .loignbtn {
+  color: #0A6847;
+  background: #F3CA52;
+  border-radius: 999px;
+  font-weight: bold;
+  padding: 0.5vw 2.5vw;
+  -webkit-box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+          box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+  font-size: 1.875vw;
+}
+
+#UserInfoEditPage #main .container {
+  padding: 0 9.453vw;
+  padding-top: 12.5vw;
+}
+#UserInfoEditPage #main .container .Titleindex {
+  line-height: 3.125vw;
+  margin-bottom: 2.5vw;
+  position: relative;
+}
+#UserInfoEditPage #main .container .Titleindex .title {
+  font-size: 2.815vw;
+  margin-bottom: 0.3125vw;
+  font-weight: bold;
+}
+#UserInfoEditPage #main .container .Titleindex .SubTitle {
+  color: #757575;
+  font-size: 1.562vw;
+}
+#UserInfoEditPage #main .container .Titleindex .InfoEdit {
+  position: absolute;
+  width: 3.75vw;
+  top: 2.421vw;
+  right: 2.421vw;
+  cursor: pointer;
+}
+#UserInfoEditPage #main .container .UserInfo {
+  font-size: 1.875vw;
+}
+#UserInfoEditPage #main .container .UserInfo .UserInfoIndex {
+  display: table;
+  margin: 0 auto;
+  padding: 6.406vw 0 2.421vw 0;
+}
+#UserInfoEditPage #main .container .UserInfo .UserInfoIndex .UserInfoList {
+  margin-bottom: 4.296vw;
+}
+#UserInfoEditPage #main .container .UserInfo .UserInfoIndex .UserInfoList label {
+  display: inline-block;
+  width: 7.5vw;
+  color: #757575;
+  -moz-text-align-last: justify;
+       text-align-last: justify;
+}
+#UserInfoEditPage #main .container .UserInfo .UserInfoIndex .UserInfoList input {
+  margin-left: 16.328vw;
+  background: -webkit-gradient(linear, left bottom, left top, from(rgba(216, 213, 213, 0.1019607843)), to(rgba(224, 208, 208, 0.1019607843)));
+  background: linear-gradient(to top, rgba(216, 213, 213, 0.1019607843) 0%, rgba(224, 208, 208, 0.1019607843) 100%);
+  border: 2px solid rgba(0, 0, 0, 0.25);
+  border-radius: 0.781vw;
+  font-weight: bold;
+  color: #535252;
+  text-align: center;
+  padding: 1.484vw 3.515vw;
+  -webkit-box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+          box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+}
+#UserInfoEditPage #main .container .UserInfo .BottomIndex {
+  margin: 4.296vw 0 6.718vw 0;
+  text-align: right;
+  color: #757575;
+  line-height: 3.125vw;
+  font-size: 1.875vw;
+}
+#UserInfoEditPage #main .container .UserInfo .BottomIndex .Editbtn {
+  margin-top: 1.171vw;
+  color: #000;
+  background: #F3CA52;
+  border-radius: 1.171vw;
+  font-weight: bold;
+  padding: 1.171vw;
+  -webkit-box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+          box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+}
+
+body, html {
+  overflow: visible;
+}
+
+#HotelDetalPage #main {
+  margin-top: 8.281vw;
+}
+#HotelDetalPage #main .container .Hotel_TitleImg {
+  width: 100vw;
+}
+#HotelDetalPage #main .container .HotelDetal_Menu {
+  position: sticky;
+  top: 8vw;
+  z-index: 99;
+  background: #fff;
+}
+#HotelDetalPage #main .container .HotelDetal_Menu ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 5.937vw;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  line-height: 5.078vw;
+  font-size: 1.875vw;
+}
+#HotelDetalPage #main .container hr {
+  margin: 0 5.078vw;
+}
+#HotelDetalPage #main .container #HotelDetal {
+  padding: 3.125vw 5.078vw 3.343vw 5.078vw;
+}
+#HotelDetalPage #main .container #HotelDetal .Hotel_Name {
+  font-size: 2.812vw;
+  font-weight: bold;
+}
+#HotelDetalPage #main .container #HotelDetal .Hotel_Address {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 0.546vw 0 2.031vw 0;
+  font-size: 1.875vw;
+}
+#HotelDetalPage #main .container #HotelDetal .Hotel_Address .PlaceMark {
+  font-weight: bold;
+  width: 3.75vw;
+}
+#HotelDetalPage #main .container #HotelDetal .Hotel_Room {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 1.328vw;
+  font-size: 1.25vw;
+  margin-bottom: 2.812vw;
+}
+#HotelDetalPage #main .container #HotelDetal .Hotel_Room .Hotel_Room_Index .Hotel_Room_Img {
+  width: 17.187vw;
+  margin-bottom: 1.015vw;
+  border-radius: 999px;
+}
+#HotelDetalPage #main .container #HotelDetal .Hotel_Room .Hotel_Room_Index .Hotel_Room_Img:hover {
+  width: 19vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Introduce .Hotel_Introduce_Index {
+  margin-top: 1.171vw;
+  line-height: 2vw;
+  font-size: 1.093vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Introduce .Hotel_Introduce_Index .span_bold {
+  font-weight: bold;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Facility {
+  background: #F3CA52;
+  border-radius: 1.562vw;
+  margin: 3.906vw 0;
+  padding: 2.421vw 1.328vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Facility .Hotel_Facility_Item {
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 2.734vw;
+  margin-top: 0.781vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Facility .Hotel_Facility_Item ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 2.734vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Facility .Hotel_Facility_Item ul li {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 0.39vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Facility .Hotel_Facility_Item ul li .FacilityIcon {
+  display: block;
+  width: 1.562vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Rule .Hotel_Rule_Item_Title {
+  width: 7vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Rule .Hotel_Rule_Item {
+  gap: 2.343vw;
+  margin-top: 0.781vw;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Rule .Hotel_Rule_Item ul {
+  padding-left: 1.262vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Rule .Hotel_Rule_Item ul li {
+  list-style-type: disc;
+  font-size: 1.093vw;
+  line-height: 1.718vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Comment {
+  margin-top: 3.906vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Comment .TotalComment, #HotelDetalPage #main .container #HotelDetal #Hotel_Comment .PersonalComment {
+  border-radius: 0.781vw;
+  -webkit-box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+          box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Comment .TotalComment {
+  background: #F3CA52;
+  padding: 2.148vw 2.343vw;
+  gap: 10.937vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Comment .TotalComment .TotalComment_Left {
+  font-size: 1.562vw;
+  line-height: 2.187vw;
+  font-weight: bold;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Comment .TotalComment .TotalComment_Left .Total_Rating {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-top: 0.39vw;
+  gap: 1.562vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Comment .TotalComment .TotalComment_Left .Total_Rating .RatingScore {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 0.39vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Comment .TotalComment .TotalComment_Left .Total_Rating .RatingScore .StarImg {
+  width: 2.5vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Comment .TotalComment .TotalComment_Left .Total_Rating .recommend .percent {
+  color: #0A6847;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Comment .TotalComment .TotalComment_Right {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 6.25vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Comment .TotalComment .TotalComment_Right .CategoryScoreBox {
+  text-align: center;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Comment .TotalComment .TotalComment_Right .CategoryScoreBox .Category_Score {
+  font-size: 2.5vw;
+  font-weight: bold;
+  margin-bottom: 0.781vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Comment .TotalComment .TotalComment_Right .CategoryScoreBox .Category_Item {
+  font-size: 1.562vw;
+  line-height: 2.187vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Comment .PersonalComment {
+  margin-top: 1.562vw;
+  padding: 2.734vw 2.07vw;
+  gap: 2.343vw;
+  font-size: 1.093vw;
+  line-height: 1.718vw;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Comment .PersonalComment .PersonalComment_L .Live_P {
+  font-size: 1.562vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Comment .PersonalComment .PersonalComment_L .Live_R {
+  margin: 0.781vw 0;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Comment .PersonalComment .PersonalComment_M {
+  width: 57.187vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Comment .PersonalComment .PersonalComment_M .Peraonal_Score {
+  font-weight: bold;
+  color: #0A6847;
+  font-size: 1.25vw;
+  line-height: 1.875vw;
+  margin-bottom: 0.39vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Comment .PersonalComment .PersonalComment_M .Peraonal_Score .Peraonal_Score_Num {
+  font-size: 2.5vw;
+  line-height: 3.125vw;
+  margin-right: 0.781vw;
+}
+#HotelDetalPage #main .container #HotelDetal #Hotel_Comment .PersonalComment .PersonalComment_R {
+  opacity: 0.5;
+}
+#HotelDetalPage #main .container #HotelDetal .Hotel_Name, #HotelDetalPage #main .container #HotelDetal .Hotel_Address, #HotelDetalPage #main .container #HotelDetal .Hotel_Room, #HotelDetalPage #main .container #HotelDetal #Hotel_Introduce, #HotelDetalPage #main .container #HotelDetal #Hotel_Facility, #HotelDetalPage #main .container #HotelDetal #Hotel_Rule {
+  margin-right: 35.625vw;
+}
+#HotelDetalPage #main .container #HotelDetal .Hotel_Name .HotelDetal_Title, #HotelDetalPage #main .container #HotelDetal .Hotel_Address .HotelDetal_Title, #HotelDetalPage #main .container #HotelDetal .Hotel_Room .HotelDetal_Title, #HotelDetalPage #main .container #HotelDetal #Hotel_Introduce .HotelDetal_Title, #HotelDetalPage #main .container #HotelDetal #Hotel_Facility .HotelDetal_Title, #HotelDetalPage #main .container #HotelDetal #Hotel_Rule .HotelDetal_Title {
+  font-size: 1.562vw;
+  font-weight: bold;
+  line-height: 2.187vw;
+}
+#HotelDetalPage #main .container #HotelDetal .Hotel_Name .span_marginR, #HotelDetalPage #main .container #HotelDetal .Hotel_Address .span_marginR, #HotelDetalPage #main .container #HotelDetal .Hotel_Room .span_marginR, #HotelDetalPage #main .container #HotelDetal #Hotel_Introduce .span_marginR, #HotelDetalPage #main .container #HotelDetal #Hotel_Facility .span_marginR, #HotelDetalPage #main .container #HotelDetal #Hotel_Rule .span_marginR {
+  margin-right: 1.171vw;
+}
+#HotelDetalPage #main .container #HotelDetal .Hotel_Name .Hotel_Facility_Item, #HotelDetalPage #main .container #HotelDetal .Hotel_Name .Hotel_Rule_Item, #HotelDetalPage #main .container #HotelDetal .Hotel_Address .Hotel_Facility_Item, #HotelDetalPage #main .container #HotelDetal .Hotel_Address .Hotel_Rule_Item, #HotelDetalPage #main .container #HotelDetal .Hotel_Room .Hotel_Facility_Item, #HotelDetalPage #main .container #HotelDetal .Hotel_Room .Hotel_Rule_Item, #HotelDetalPage #main .container #HotelDetal #Hotel_Introduce .Hotel_Facility_Item, #HotelDetalPage #main .container #HotelDetal #Hotel_Introduce .Hotel_Rule_Item, #HotelDetalPage #main .container #HotelDetal #Hotel_Facility .Hotel_Facility_Item, #HotelDetalPage #main .container #HotelDetal #Hotel_Facility .Hotel_Rule_Item, #HotelDetalPage #main .container #HotelDetal #Hotel_Rule .Hotel_Facility_Item, #HotelDetalPage #main .container #HotelDetal #Hotel_Rule .Hotel_Rule_Item {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  font-size: 1.093vw;
+  line-height: 1.718vw;
+}
+#HotelDetalPage #main .container #HotelDetal .Hotel_Name .Hotel_Facility_Item .Hotel_Rule_Item_Title, #HotelDetalPage #main .container #HotelDetal .Hotel_Name .Hotel_Facility_Item .Hotel_Facility_Item_Title, #HotelDetalPage #main .container #HotelDetal .Hotel_Name .Hotel_Rule_Item .Hotel_Rule_Item_Title, #HotelDetalPage #main .container #HotelDetal .Hotel_Name .Hotel_Rule_Item .Hotel_Facility_Item_Title, #HotelDetalPage #main .container #HotelDetal .Hotel_Address .Hotel_Facility_Item .Hotel_Rule_Item_Title, #HotelDetalPage #main .container #HotelDetal .Hotel_Address .Hotel_Facility_Item .Hotel_Facility_Item_Title, #HotelDetalPage #main .container #HotelDetal .Hotel_Address .Hotel_Rule_Item .Hotel_Rule_Item_Title, #HotelDetalPage #main .container #HotelDetal .Hotel_Address .Hotel_Rule_Item .Hotel_Facility_Item_Title, #HotelDetalPage #main .container #HotelDetal .Hotel_Room .Hotel_Facility_Item .Hotel_Rule_Item_Title, #HotelDetalPage #main .container #HotelDetal .Hotel_Room .Hotel_Facility_Item .Hotel_Facility_Item_Title, #HotelDetalPage #main .container #HotelDetal .Hotel_Room .Hotel_Rule_Item .Hotel_Rule_Item_Title, #HotelDetalPage #main .container #HotelDetal .Hotel_Room .Hotel_Rule_Item .Hotel_Facility_Item_Title, #HotelDetalPage #main .container #HotelDetal #Hotel_Introduce .Hotel_Facility_Item .Hotel_Rule_Item_Title, #HotelDetalPage #main .container #HotelDetal #Hotel_Introduce .Hotel_Facility_Item .Hotel_Facility_Item_Title, #HotelDetalPage #main .container #HotelDetal #Hotel_Introduce .Hotel_Rule_Item .Hotel_Rule_Item_Title, #HotelDetalPage #main .container #HotelDetal #Hotel_Introduce .Hotel_Rule_Item .Hotel_Facility_Item_Title, #HotelDetalPage #main .container #HotelDetal #Hotel_Facility .Hotel_Facility_Item .Hotel_Rule_Item_Title, #HotelDetalPage #main .container #HotelDetal #Hotel_Facility .Hotel_Facility_Item .Hotel_Facility_Item_Title, #HotelDetalPage #main .container #HotelDetal #Hotel_Facility .Hotel_Rule_Item .Hotel_Rule_Item_Title, #HotelDetalPage #main .container #HotelDetal #Hotel_Facility .Hotel_Rule_Item .Hotel_Facility_Item_Title, #HotelDetalPage #main .container #HotelDetal #Hotel_Rule .Hotel_Facility_Item .Hotel_Rule_Item_Title, #HotelDetalPage #main .container #HotelDetal #Hotel_Rule .Hotel_Facility_Item .Hotel_Facility_Item_Title, #HotelDetalPage #main .container #HotelDetal #Hotel_Rule .Hotel_Rule_Item .Hotel_Rule_Item_Title, #HotelDetalPage #main .container #HotelDetal #Hotel_Rule .Hotel_Rule_Item .Hotel_Facility_Item_Title {
+  font-weight: bold;
+  font-size: 1.25vw;
+  line-height: 1.875vw;
+}
+#HotelDetalPage #main .container #HotelDetal, #HotelDetalPage #main .container #Hotel_Introduce, #HotelDetalPage #main .container #Hotel_Facility, #HotelDetalPage #main .container #Hotel_Rule, #HotelDetalPage #main .container #Hotel_Comment {
+  scroll-margin-top: 15vw;
+}
+#HotelDetalPage #main .container .SearchRoom {
+  background: #fff;
+  border-radius: 0 0 10px 10px;
+  width: 30.468vw;
+  text-align: center;
+  border-radius: 3.125vw 3.125vw 0.781vw 0.781vw;
+  position: absolute;
+  top: 43.828vw;
+  right: 5.078vw;
+  -webkit-box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+          box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+  padding-bottom: 3.046vw;
+}
+#HotelDetalPage #main .container .SearchRoom .SearchRoom_header {
+  background: #F3CA52;
+  border-radius: 3.125vw 3.125vw 0 0;
+  padding: 1.562vw 0 0.781vw 0;
+  line-height: 3.125vw;
+  font-size: 1.875vw;
+  font-weight: bold;
+}
+#HotelDetalPage #main .container .SearchRoom .SearchRoom_Index {
+  padding: 0 2.343vw;
+  padding-top: 3.281vw;
+  font-size: 1.25vw;
+}
+#HotelDetalPage #main .container .SearchRoom .SearchRoom_Index .SearchRoom_Index_Inpu1 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 0.781vw;
+  margin-bottom: 1.562vw;
+}
+#HotelDetalPage #main .container .SearchRoom .SearchRoom_Index .SearchRoom_Index_Inpu1 .SearchRoom_Index_InputBox {
+  width: 12.5vw;
+}
+#HotelDetalPage #main .container .SearchRoom .SearchRoom_Index .SearchRoom_Index_Inpu2 {
+  margin-bottom: 1.562vw;
+}
+#HotelDetalPage #main .container .SearchRoom .SearchRoom_Index .SearchRoom_Index_InputBox {
+  -webkit-box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+          box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+  position: relative;
+  padding: 1.562vw;
+  padding-top: 4.125vw;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  border-radius: 5.125vw;
+}
+#HotelDetalPage #main .container .SearchRoom .SearchRoom_Index .SearchRoom_Index_InputBox label {
+  position: absolute;
+  top: 2vw;
+}
+#HotelDetalPage #main .container .SearchRoom .SearchRoom_Index .SearchRoom_Index_InputBox input, #HotelDetalPage #main .container .SearchRoom .SearchRoom_Index .SearchRoom_Index_InputBox select {
+  width: 100%;
+  opacity: 0.5;
+}
+#HotelDetalPage #main .container .SearchRoom .SearchRoom_Index #SearchRoom_Index_InputBox_L {
+  border-radius: 5.125vw 0 0 5.125vw;
+}
+#HotelDetalPage #main .container .SearchRoom .SearchRoom_Index #SearchRoom_Index_InputBox_R {
+  border-radius: 0 5.125vw 5.125vw 0;
+}
+#HotelDetalPage #main .container .SearchRoom .bookingbtn {
+  background: #F3CA52;
+  border-radius: 999px;
+  font-weight: bold;
+  padding: 0.5vw 2.5vw;
+  margin-top: 2.343vw;
+  -webkit-box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+          box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+  font-size: 1.875vw;
+}
+
+.SearchBox {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 1.562vw;
+  background: #F3CA52;
+  padding: 1.093vw;
+  border-radius: 5.125vw;
+}
+.SearchBox .SearchBox_Index {
+  position: relative;
+  background: #fff;
+  font-size: 1.25vw;
+  padding: 1.406vw 2.734vw;
+  padding-top: 3.025vw;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+.SearchBox .SearchBox_Index label {
+  position: absolute;
+  top: 1.5vw;
+}
+.SearchBox .SearchBox_Index input, .SearchBox .SearchBox_Index select {
+  width: 100%;
+  opacity: 0.5;
+}
+.SearchBox #SearchBox_Index_Place {
+  width: 19.14vw;
+  border-radius: 5.125vw 2.862vw 2.862vw 5.125vw;
+}
+.SearchBox #SearchBox_Index_InD, .SearchBox #SearchBox_Index_OutD, .SearchBox #SearchBox_Index_People {
+  width: 15.625vw;
+  border-radius: 1.562vw;
+}
+.SearchBox #SearchBox_Index_Start {
+  width: 10.546vw;
+  border-radius: 2.862vw 5.125vw 5.125vw 2.862vw;
+  padding-top: 1.406vw;
+}
+.SearchBox #SearchBox_Index_Start .SearchIcon {
+  width: 3.75vw;
+}
+
+#HomePage #main {
+  margin-top: 13.75vw;
+}
+#HomePage #main .container {
+  padding: 0 7.5vw;
+}
+#HomePage #main .container .SearchBox {
+  margin-bottom: 4.765vw;
+}
+#HomePage #main .container .ShowHotel {
+  margin-bottom: 7.812vw;
+}
+#HomePage #main .container .ShowHotel .ShowHotel_header {
+  position: relative;
+  line-height: 3.125vw;
+  font-size: 2.5vw;
+  font-weight: bold;
+}
+#HomePage #main .container .ShowHotel .ShowHotel_header .ShowHotel_nav {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+#HomePage #main .container .ShowHotel .ShowHotel_header .ShowHotel_nav .prev-btn, #HomePage #main .container .ShowHotel .ShowHotel_header .ShowHotel_nav .next-btn {
+  width: 3vw;
+}
+#HomePage #main .container .ShowHotel .ShowHotel_list {
+  margin-top: 1.718vw;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-transition: -webkit-transform 0.4s ease;
+  transition: -webkit-transform 0.4s ease;
+  transition: transform 0.4s ease;
+  transition: transform 0.4s ease, -webkit-transform 0.4s ease;
+  overflow: hidden;
+  width: 100%;
+  gap: 2.343vw;
+}
+#HomePage #main .container .ShowHotel .ShowHotel_list .ShowHotel_item {
+  cursor: pointer;
+}
+#HomePage #main .container .ShowHotel .ShowHotel_list .ShowHotel_item .ShowHotel_img {
+  width: 19.531vw;
+}
+#HomePage #main .container .ShowHotel .ShowHotel_list .ShowHotel_item .ShowHotel_img:hover {
+  width: 21.531vw;
+}
+#HomePage #main .container .ShowHotel .ShowHotel_list .ShowHotel_item .ShowHotel_img:hover img {
+  border-radius: 1.562vw;
+}
+#HomePage #main .container .ShowHotel .ShowHotel_list .ShowHotel_item .ShowHotel_name {
+  margin-top: 0.781vw;
+  line-height: 1.718vw;
+  font-size: 1.562vw;
+}
+
+#SearchPage #main {
+  margin-top: 13.75vw;
+}
+#SearchPage #main .container .SearchBox {
+  margin: 0 7.5vw 2.031vw 7.5vw;
+}
+#SearchPage #main .container .SearchResult {
+  background: #7ABA78;
+  padding: 4.453vw 7.5vw;
+}
+#SearchPage #main .container .SearchResult .SearchResult_Item {
+  line-height: 3.125vw;
+  font-size: 2.5vw;
+  font-weight: bold;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 2.343vw;
+  border-radius: 1.953vw;
+  padding: 1.953vw;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-bottom: 3.9vw;
+  background: #fff;
+  -webkit-transition: -webkit-transform 0.3s ease;
+  transition: -webkit-transform 0.3s ease;
+  transition: transform 0.3s ease;
+  transition: transform 0.3s ease, -webkit-transform 0.3s ease;
+}
+#SearchPage #main .container .SearchResult .SearchResult_Item:hover {
+  -webkit-transform: scale(1.1);
+          transform: scale(1.1);
+}
+#SearchPage #main .container .SearchResult .SearchResult_Item .SearchResult_Item_Img {
+  width: 19.531vw;
+}
+#SearchPage #main .container .SearchResult .SearchResult_Item .SearchResult_Item_Text {
+  width: 31.64vw;
+}
+#SearchPage #main .container .SearchResult .SearchResult_Item .SearchResult_Item_Text .SearchResult_Item_Text_HM {
+  margin-bottom: 0.468vw;
+}
+#SearchPage #main .container .SearchResult .SearchResult_Item .SearchResult_Item_Text .SearchResult_Item_Text_HR {
+  line-height: 2.187vw;
+  font-size: 1.562vw;
+  font-weight: normal;
+}
+#SearchPage #main .container .SearchResult .SearchResult_Item .SearchResult_Item_Cost span {
+  font-size: 1.25vw;
+}
+#SearchPage #main .container .SearchResult .SearchResult_Item .SearchResult_Item_Bookbtn button {
+  background: #0A6847;
+  font-weight: bold;
+  padding: 0.781vw 2.968vw;
+  border-radius: 1.562vw;
+  -webkit-box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+          box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+}
+#SearchPage #main .container .SearchResult .SearchResult_Item .SearchResult_Item_Bookbtn button:hover {
+  background: #F3CA52;
+}
+#SearchPage #main .container .SearchResult .SearchResult_Item .SearchResult_Item_Bookbtn button a {
+  color: #fff;
+}
+
+#CheckoutPage #main .container {
+  padding: 0 9.453vw;
+  padding-top: 12.5vw;
+  line-height: 3.125vw;
+}
+#CheckoutPage #main .container .Titleindex {
+  margin-bottom: 2.5vw;
+  position: relative;
+}
+#CheckoutPage #main .container .Titleindex .title {
+  font-size: 2.815vw;
+  margin-bottom: 0.3125vw;
+  font-weight: bold;
+}
+#CheckoutPage #main .container .Titleindex .SubTitle {
+  color: #757575;
+  font-size: 1.562vw;
+}
+#CheckoutPage #main .container .Checkout_detail .Checkout_Hotel_Name {
+  padding: 2.73vw 3.281vw;
+  margin: 2.812vw 0 4.292vw 0;
+  color: #535252;
+  background: -webkit-gradient(linear, left bottom, left top, from(rgba(216, 213, 213, 0.1019607843)), to(rgba(224, 208, 208, 0.1019607843)));
+  background: linear-gradient(to top, rgba(216, 213, 213, 0.1019607843) 0%, rgba(224, 208, 208, 0.1019607843) 100%);
+  border-radius: 0.781vw;
+  border: 1px solid #000;
+  font-size: 1.875vw;
+  font-weight: bold;
+}
+#CheckoutPage #main .container .Checkout_detail .Checkout_Hotel_Item {
+  margin-bottom: 3.671vw;
+}
+#CheckoutPage #main .container .Checkout_detail .Checkout_Hotel_Item .Checkout_Hotel_Item_Title {
+  color: #757575;
+  font-size: 2.187vw;
+  margin-bottom: 0.625vw;
+}
+#CheckoutPage #main .container .Checkout_detail .Checkout_Hotel_Item .Checkout_Hotel_Item_Info {
+  color: #535252;
+  font-size: 1.562vw;
+  font-weight: bold;
+}
+#CheckoutPage #main .container .Checkout_detail .Checkout_Total {
+  margin-top: 7.187vw;
+  position: relative;
+}
+#CheckoutPage #main .container .Checkout_detail .Checkout_Total .Checkout_Total_Title {
+  color: #757575;
+  font-size: 2.187vw;
+}
+#CheckoutPage #main .container .Checkout_detail .Checkout_Total .Checkout_Total_Cost {
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-size: 2.812vw;
+  font-weight: bold;
+}
+#CheckoutPage #main .container .Checkout_detail .BottomIndex {
+  margin: 4.531vw 0 6.718vw 0;
+  text-align: right;
+  color: #757575;
+  font-size: 1.875vw;
+}
+#CheckoutPage #main .container .Checkout_detail .BottomIndex .Paybtn {
+  margin-top: 1.171vw;
+  color: #000;
+  background: #F3CA52;
+  border-radius: 1.171vw;
+  font-weight: bold;
+  padding: 1.171vw;
+  -webkit-box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+          box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+}
+
+#ManageOrderPage #main .container {
+  padding-top: 12.5vw;
+  line-height: 3.125vw;
+  font-weight: bold;
+}
+#ManageOrderPage #main .container .Title_index {
+  padding: 0 9.453vw;
+}
+#ManageOrderPage #main .container .Title_index .title {
+  font-size: 2.815vw;
+  margin-bottom: 0.3125vw;
+}
+#ManageOrderPage #main .container .Title_index .SubTitle {
+  font-size: 1.562vw;
+  color: #757575;
+  font-weight: normal;
+  margin-bottom: 2.343vw;
+}
+#ManageOrderPage #main .container .orderform {
+  margin: 3.906vw 0 7.265vw 8.906vw;
+}
+#ManageOrderPage #main .container .orderform .orderform_title {
+  font-size: 2.5vw;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box {
+  margin: 2.578vw 0 0 3.75vw;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Month {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 0.625vw;
+  font-size: 2.187vw;
+  color: #535252;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Month .order_Month_mark {
+  width: 0.703vw;
+  height: 2.578vw;
+  background: #DCDCDC;
+  border-radius: 1.406vw;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box {
+  margin: 2.578vw 0 0 0.625vw;
+  font-size: 1.875vw;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Place {
+  font-weight: normal;
+  margin-bottom: 1.093vw;
+  color: #535252;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item {
+  margin: 0 8.203vw 2.734vw 0;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Summary {
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 3.062vw;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Summary .order_Item_L {
+  width: 15.37vw;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Summary .order_Item_L img {
+  border-radius: 1.562vw;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Summary .order_Item_M {
+  width: 41.876vw;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Summary .order_Item_M .order_Item_HotelName {
+  margin-bottom: 1.562vw;
+  font-size: 2.343vw;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Summary .order_Item_M .order_Item_Hotel_OrderID {
+  margin-bottom: 0.859vw;
+  width: 12.187vw;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Summary .order_Item_M .order_Item_Hotel_OrderID, #ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Summary .order_Item_M .order_Item_LiveDate, #ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Summary .order_Item_M .order_Item_LivePeople, #ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Summary .order_Item_M .order_Item_LiveDay {
+  font-size: 1.25vw;
+  background: #DCDCDC;
+  border-radius: 0.781vw;
+  padding: 0 0.546vw;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Summary .order_Item_M .order_Item_Hotel_OtherInfo {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 1.171vw;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Summary .order_Item_R {
+  font-size: 1.562vw;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Summary .order_Item_R .order_Item_seeDetailbtn {
+  cursor: pointer;
+  background: #F3CA52;
+  border-radius: 1.171vw;
+  padding: 0.273vw 0.429vw;
+  -webkit-box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+          box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Detail {
+  display: none;
+  margin-top: 1.8625vw;
+  border-radius: 1.406vw;
+  border: 2px solid rgba(0, 0, 0, 0.24);
+  padding: 3.437vw 5.156vw;
+  -webkit-box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+          box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Detail .order_Detail_Index {
+  margin-top: 1.5625vw;
+  position: relative;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Detail .order_Detail_Index .order_Detail_Item {
+  margin-bottom: 3.281vw;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Detail .order_Detail_Index .order_Detail_Item .order_Detail_Item_Title {
+  font-size: 2.5vw;
+  color: #535252;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Detail .order_Detail_Index .order_Detail_Item .order_Detail_Item_info {
+  font-size: 1.562vw;
+  color: #757575;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Detail .order_Detail_Index .Date2Date {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 1.484vw;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Detail .order_Detail_Index .Date2Date .Date2DateIcon {
+  margin-right: 1.093vw;
+  width: 3.75vw;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Detail .order_Detail_Index .BottomIndex {
+  position: absolute;
+  right: 2vw;
+  bottom: 1vw;
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item .order_Item_Detail .order_Detail_Index .BottomIndex .Cancelbtn {
+  background: #F3CA52;
+  border-radius: 1.171vw;
+  font-weight: bold;
+  padding: 1.5vw 2.5vw;
+  -webkit-box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+          box-shadow: 0 0.3124vw 0.468vw rgba(0, 0, 0, 0.3);
+}
+#ManageOrderPage #main .container .orderform .order_Month_Box .order_Place_Box .order_Item hr {
+  margin-top: 4.062vw;
+}
+/*# sourceMappingURL=main.css.map */
